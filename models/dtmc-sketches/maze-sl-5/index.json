@@ -1,0 +1,36 @@
+{
+  "name": "maze-sl-5",
+  "type": "dtmc-sketches",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/archive/jair24-synthesis/maze-sl-5",
+      "files": {
+        "easy.props": "easy.props",
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    },
+    {
+      "repository": "https://github.com/linusheck/molehill",
+      "commit": "b5f574aafc94acb50f70b7c5befbc16422dd7229",
+      "path": "resources/benchmark-q1/jair/sat_maze-sl-5",
+      "files": {
+        "easy.props": "easy.props",
+        "sketch.props": "q1-sat.props",
+        "sketch.templ": "sketch.templ"
+      }
+    },
+    {
+      "repository": "https://github.com/linusheck/molehill",
+      "commit": "b5f574aafc94acb50f70b7c5befbc16422dd7229",
+      "path": "resources/benchmark-q1/jair/unsat_maze-sl-5",
+      "files": {
+        "easy.props": "easy.props",
+        "sketch.props": "q1-unsat.props",
+        "sketch.templ": "sketch.templ"
+      }
+    }
+  ]
+}

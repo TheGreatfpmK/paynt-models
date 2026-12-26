@@ -1,0 +1,26 @@
+{
+  "name": "herman-custom",
+  "type": "dtmc-sketches",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/dtmc/simon/herman/custom",
+      "files": {
+        "default.templ": "default.templ",
+        "generate_herman_sketch.py": "generate_herman_sketch.py",
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    },
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/performance-test/herman-custom",
+      "files": {
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    }
+  ]
+}

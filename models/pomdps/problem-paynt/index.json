@@ -1,0 +1,15 @@
+{
+  "name": "problem-paynt",
+  "type": "pomdps",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/archive/cav23-saynt/problem-paynt",
+      "files": {
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "tover-icy-h40-fp",
+  "type": "pomdps",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": null,
+      "path": "models/paynt-hard-examples/05-icy-h40-fp",
+      "note": "untracked in the PAYNT working copy (ToVer's product POMDPs, see the model's README.md)",
+      "files": {
+        "README.md": "README.md",
+        "info.json": "info.json",
+        "model.drn": "model.drn",
+        "property.props": "property.props"
+      }
+    }
+  ]
+}

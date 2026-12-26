@@ -1,0 +1,18 @@
+{
+  "name": "dpm-large",
+  "type": "dtmc-sketches",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/archive/jair24-synthesis/case-studies/dpm-large",
+      "files": {
+        "easy.props": "easy.props",
+        "lost.props": "lost.props",
+        "power.props": "power.props",
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    }
+  ]
+}

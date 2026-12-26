@@ -1,0 +1,16 @@
+{
+  "name": "maze-steps",
+  "type": "mdps",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/performance-test/maze-steps",
+      "files": {
+        "discounted.props": "discounted.props",
+        "model-random.drn": "model-random.drn",
+        "state-valuations.json": "state-valuations.json"
+      }
+    }
+  ]
+}

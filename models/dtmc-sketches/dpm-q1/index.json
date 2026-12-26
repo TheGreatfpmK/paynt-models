@@ -1,0 +1,24 @@
+{
+  "name": "dpm-q1",
+  "type": "dtmc-sketches",
+  "sources": [
+    {
+      "repository": "https://github.com/linusheck/molehill",
+      "commit": "b5f574aafc94acb50f70b7c5befbc16422dd7229",
+      "path": "resources/benchmark-q1/jair/sat_dpm",
+      "files": {
+        "sketch.props": "q1-sat.props",
+        "sketch.templ": "sketch.templ"
+      }
+    },
+    {
+      "repository": "https://github.com/linusheck/molehill",
+      "commit": "b5f574aafc94acb50f70b7c5befbc16422dd7229",
+      "path": "resources/benchmark-q1/jair/unsat_dpm",
+      "files": {
+        "sketch.props": "q1-unsat.props",
+        "sketch.templ": "sketch.templ"
+      }
+    }
+  ]
+}

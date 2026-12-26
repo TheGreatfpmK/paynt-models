@@ -1,0 +1,24 @@
+{
+  "name": "hallway",
+  "type": "pomdps",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/archive/cav23-saynt/hallway",
+      "files": {
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    },
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/archive/uai22-pomdp/hallway",
+      "files": {
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    }
+  ]
+}

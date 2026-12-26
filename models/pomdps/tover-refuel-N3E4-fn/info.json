@@ -1,0 +1,30 @@
+{
+  "experiment": "refuel (parameters={'constants': 'N=3,ENERGY=4'},learning_method=lsharp_monitor,smt_behaviour=anytime,seed_from_search=True)",
+  "check": "fn",
+  "bound": 0.35,
+  "property": "P>0.35001 [F \"goal\" || F \"condition\"]",
+  "horizon": 10,
+  "alphabet_size": 72,
+  "mc_states": 263,
+  "monitor_states": 2,
+  "product_states": 1913,
+  "product_observations": 23,
+  "belief_search_seconds": 8.242,
+  "distinct_beliefs": 706977,
+  "belief_monitor_pairs_explored": 1611796,
+  "optimum_risk": 0.32479000000000025,
+  "optimum_paynt_value": 0.32479000000000025,
+  "property_holds_for_some_trace": false,
+  "witness_trace": [
+    "{ax:0,ay:0,fuelempty:1,fuelfull:1,meter:4,start:true}",
+    "{ax:0,ay:1,fuelempty:1,fuelfull:0,meter:2,start:true}",
+    "{ax:2,ay:1,fuelempty:1,fuelfull:0,meter:3,start:true}",
+    "{ax:1,ay:1,fuelempty:0,fuelfull:0,meter:2,start:true}",
+    "{ax:1,ay:1,fuelempty:1,fuelfull:1,meter:4,start:true}",
+    "{ax:2,ay:1,fuelempty:1,fuelfull:0,meter:1,start:true}",
+    "{ax:0,ay:1,fuelempty:1,fuelfull:0,meter:3,start:true}",
+    "{ax:0,ay:0,fuelempty:0,fuelfull:0,meter:0,start:true}",
+    "{ax:0,ay:0,fuelempty:1,fuelfull:1,meter:4,start:true}",
+    "{ax:1,ay:0,fuelempty:1,fuelfull:0,meter:4,start:true}"
+  ]
+}

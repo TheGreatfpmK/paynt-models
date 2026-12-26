@@ -1,0 +1,24 @@
+{
+  "name": "kydie",
+  "type": "dtmc-sketches",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/dtmc/kydie",
+      "files": {
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    },
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/performance-test/kydie",
+      "files": {
+        "sketch.props": "sketch.props",
+        "sketch.templ": "sketch.templ"
+      }
+    }
+  ]
+}

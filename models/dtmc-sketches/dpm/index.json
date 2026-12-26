@@ -1,0 +1,25 @@
+{
+  "name": "dpm",
+  "type": "dtmc-sketches",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/archive/cav21-paynt/dpm",
+      "files": {
+        "easy.props": "easy.props",
+        "hard.props": "hard.props",
+        "sketch.templ": "sketch.templ"
+      }
+    },
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": "7eecb8d73b7af202e216655fe6e89c321960a399",
+      "path": "models/archive/jair24-synthesis/dpm",
+      "files": {
+        "sketch.props": "hard.props",
+        "sketch.templ": "sketch.templ"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "experiment": "icy-driving (horizon=40,learning_method=lsharp_monitor,smt_behaviour=anytime,seed_from_search=True)",
+  "check": "fp",
+  "bound": 0.09999999999999998,
+  "property": "P>0.90001 [F \"stop\" || F \"condition\"]",
+  "horizon": 40,
+  "alphabet_size": 2,
+  "mc_states": 27,
+  "monitor_states": 1,
+  "product_states": 783,
+  "product_observations": 44,
+  "belief_search_seconds": 0.011,
+  "distinct_beliefs": 821,
+  "belief_monitor_pairs_explored": 822,
+  "optimum_risk": 0.1,
+  "optimum_paynt_value": 0.9,
+  "property_holds_for_some_trace": false,
+  "witness_trace": []
+}

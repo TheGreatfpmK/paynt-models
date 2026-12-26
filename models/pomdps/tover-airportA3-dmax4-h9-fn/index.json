@@ -1,0 +1,18 @@
+{
+  "name": "tover-airportA3-dmax4-h9-fn",
+  "type": "pomdps",
+  "sources": [
+    {
+      "repository": "https://github.com/randriu/synthesis",
+      "commit": null,
+      "path": "models/paynt-hard-examples/03-airportA3-dmax4-h9-fn",
+      "note": "untracked in the PAYNT working copy (ToVer's product POMDPs, see the model's README.md)",
+      "files": {
+        "README.md": "README.md",
+        "info.json": "info.json",
+        "model.drn": "model.drn",
+        "property.props": "property.props"
+      }
+    }
+  ]
+}

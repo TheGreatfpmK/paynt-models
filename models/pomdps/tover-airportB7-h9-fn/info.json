@@ -1,0 +1,27 @@
+{
+  "experiment": "airport (file=airportB-7.nm,parameters={'constants': 'DMAX=3,PMAX=3'},horizon=9,learning_method=lsharp_monitor,seed=0)",
+  "check": "fn",
+  "bound": 0.35,
+  "property": "P>0.35001 [F \"goal\" || F \"condition\"]",
+  "horizon": 9,
+  "alphabet_size": 18,
+  "mc_states": 108,
+  "monitor_states": 7,
+  "product_states": 1020,
+  "product_observations": 20,
+  "belief_search_seconds": 0.018,
+  "distinct_beliefs": 3444,
+  "belief_monitor_pairs_explored": 4563,
+  "optimum_risk": 0.3396727251389226,
+  "optimum_paynt_value": 0.3396727251389226,
+  "property_holds_for_some_trace": false,
+  "witness_trace": [
+    "{d:2,pobs:2,turn:0}",
+    "{d:2,pobs:0,turn:1}",
+    "{d:2,pobs:0,turn:0}",
+    "{d:2,pobs:0,turn:1}",
+    "{d:1,pobs:0,turn:0}",
+    "{d:1,pobs:1,turn:1}",
+    "{d:0,pobs:1,turn:0}"
+  ]
+}

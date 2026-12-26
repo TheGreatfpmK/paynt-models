@@ -1,0 +1,1912 @@
+# The benchmarks of the AR search experiments (PAYNT PR #180), see README.md. model is a folder of models/, args are passed to paynt
+# after it, expected is the result paynt must report (only where it is known).
+
+[[benchmark]]
+name = "archive/cav21-paynt/dpm-demo"
+model = "dtmc-sketches/dpm-demo"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/dpm:easy.props"
+model = "dtmc-sketches/dpm"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/dpm:hard.props"
+model = "dtmc-sketches/dpm"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/grid:easy.props"
+model = "dtmc-sketches/grid"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/grid:hard.props"
+model = "dtmc-sketches/grid"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/herman/custom"
+model = "dtmc-sketches/herman-custom-cav21"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/herman:easy.props"
+model = "dtmc-sketches/herman"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/herman:hard.props"
+model = "dtmc-sketches/herman"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/maze:easy.props"
+model = "dtmc-sketches/maze"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/maze:hard.props"
+model = "dtmc-sketches/maze"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/pole:easy.props"
+model = "dtmc-sketches/pole"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/cav21-paynt/pole:hard.props"
+model = "dtmc-sketches/pole"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/4x3-95@m2"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/4x5x2-95"
+model = "pomdps/4x5x2-95"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/4x5x2-95@m2"
+model = "pomdps/4x5x2-95"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/drone-4-1"
+model = "pomdps/drone-4-1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/drone-4-1@m2"
+model = "pomdps/drone-4-1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/drone-4-2"
+model = "pomdps/drone-4-2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/drone-4-2@m2"
+model = "pomdps/drone-4-2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/drone-8-2"
+model = "pomdps/drone-8-2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/drone-8-2@m2"
+model = "pomdps/drone-8-2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-avoid-4-0"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-avoid-4-0.1@m2"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-avoid-4-0@m2"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-large-10-5"
+model = "pomdps/grid-large-10-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-large-10-5@m2"
+model = "pomdps/grid-large-10-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-large-20-5"
+model = "pomdps/grid-large-20-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-large-20-5@m2"
+model = "pomdps/grid-large-20-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-large-30-5"
+model = "pomdps/grid-large-30-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/grid-large-30-5@m2"
+model = "pomdps/grid-large-30-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/hallway"
+model = "pomdps/hallway"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/hallway2"
+model = "pomdps/hallway2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/hallway2@m2"
+model = "pomdps/hallway2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/hallway@m2"
+model = "pomdps/hallway"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/lanes-100-combined-new"
+model = "pomdps/lanes-100-combined-new"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/lanes-100-combined-new@m2"
+model = "pomdps/lanes-100-combined-new"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/maze-alex@m2"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/milos-aaai97"
+model = "pomdps/milos-aaai97"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/milos-aaai97@m2"
+model = "pomdps/milos-aaai97"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/mini-hall2"
+model = "pomdps/mini-hall2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/mini-hall2@m2"
+model = "pomdps/mini-hall2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/network"
+model = "pomdps/network"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/network-2-8-20"
+model = "pomdps/network-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/network-2-8-20@m2"
+model = "pomdps/network-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/network-3-8-20"
+model = "pomdps/network-3-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/network-3-8-20@m2"
+model = "pomdps/network-3-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/network-prio-2-8-20"
+model = "pomdps/network-prio-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/network-prio-2-8-20@m2"
+model = "pomdps/network-prio-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/network@m2"
+model = "pomdps/network"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/posterior-awareness"
+model = "pomdps/posterior-awareness"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/posterior-awareness@m2"
+model = "pomdps/posterior-awareness"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/problem-paynt"
+model = "pomdps/problem-paynt"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/problem-paynt@m2"
+model = "pomdps/problem-paynt"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/problem-storm"
+model = "pomdps/problem-storm"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/problem-storm-extended"
+model = "pomdps/problem-storm-extended"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/problem-storm-extended@m2"
+model = "pomdps/problem-storm-extended"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/problem-storm-paynt-combined"
+model = "pomdps/problem-storm-paynt-combined"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/problem-storm-paynt-combined@m2"
+model = "pomdps/problem-storm-paynt-combined"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/problem-storm@m2"
+model = "pomdps/problem-storm"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/query-s2"
+model = "pomdps/query-s2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/query-s2@m2"
+model = "pomdps/query-s2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/query-s3"
+model = "pomdps/query-s3"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/query-s3@m2"
+model = "pomdps/query-s3"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/refuel-06@m2"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/refuel-08"
+model = "pomdps/refuel-08"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/refuel-08@m2"
+model = "pomdps/refuel-08"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/refuel-20"
+model = "pomdps/refuel-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/refuel-20@m2"
+model = "pomdps/refuel-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/rocks-12"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/rocks-12@m2"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/rocks-16"
+model = "pomdps/rocks-16"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/rocks-16@m2"
+model = "pomdps/rocks-16"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/stand-tiger-95"
+model = "pomdps/stand-tiger-95"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/stand-tiger-95@m2"
+model = "pomdps/stand-tiger-95"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/web-mall"
+model = "pomdps/web-mall"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/cav23-saynt/web-mall@m2"
+model = "pomdps/web-mall"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/dpm-large"
+model = "dtmc-sketches/dpm-large"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/dpm-large:easy.props"
+model = "dtmc-sketches/dpm-large"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/dpm-large:lost.props"
+model = "dtmc-sketches/dpm-large"
+args = ["--sketch", "sketch.templ", "--props", "lost.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/dpm-large:power.props"
+model = "dtmc-sketches/dpm-large"
+args = ["--sketch", "sketch.templ", "--props", "power.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet"
+model = "dtmc-sketches/grid-meet"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-all-obs-1fsc"
+model = "dtmc-sketches/grid-meet-all-obs-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-all-obs-2fsc"
+model = "dtmc-sketches/grid-meet-all-obs-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-all-obs-3fsc"
+model = "dtmc-sketches/grid-meet-all-obs-3fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-all-obs-sl-1fsc"
+model = "dtmc-sketches/grid-meet-all-obs-sl-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-all-obs-sl-2fsc"
+model = "dtmc-sketches/grid-meet-all-obs-sl-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-all-obs-sl-3fsc"
+model = "dtmc-sketches/grid-meet-all-obs-sl-3fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-sl-1fsc"
+model = "dtmc-sketches/grid-meet-sl-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-sl-2fsc"
+model = "dtmc-sketches/grid-meet-sl-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-sl-2fsc-res"
+model = "dtmc-sketches/grid-meet-sl-2fsc-res"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/grid-meet-sl-3fsc"
+model = "dtmc-sketches/grid-meet-sl-3fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/maze-multi"
+model = "pomdps/maze-multi"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/case-studies/maze-multi@m2"
+model = "pomdps/maze-multi"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/box-pushing-1fsc"
+model = "dtmc-sketches/box-pushing-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/box-pushing-2fsc"
+model = "dtmc-sketches/box-pushing-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/dec-tiger-2fsc"
+model = "dtmc-sketches/dec-tiger-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/dec-tiger-3fsc"
+model = "dtmc-sketches/dec-tiger-3fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/grid-meet-sl-1fsc-discount"
+model = "dtmc-sketches/grid-meet-sl-1fsc-discount"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/grid-meet-sl-2fsc-discount"
+model = "dtmc-sketches/grid-meet-sl-2fsc-discount"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/grid-meet-sl-3fsc-discount"
+model = "dtmc-sketches/grid-meet-sl-3fsc-discount"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/grid3x3-1fsc"
+model = "dtmc-sketches/grid3x3-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/grid3x3-2fsc"
+model = "dtmc-sketches/grid3x3-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/recycling-2fsc"
+model = "dtmc-sketches/recycling-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dec-pomdp/recycling-3fsc"
+model = "dtmc-sketches/recycling-3fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dpm"
+model = "dtmc-sketches/dpm"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dpm-demo"
+model = "dtmc-sketches/dpm-demo-jair24"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dpm-demo:compute.props"
+model = "dtmc-sketches/dpm-demo-jair24"
+args = ["--sketch", "sketch.templ", "--props", "compute.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/dpm-demo:requests.props"
+model = "dtmc-sketches/dpm-demo-jair24"
+args = ["--sketch", "sketch.templ", "--props", "requests.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/grid"
+model = "dtmc-sketches/grid-jair24"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/grid-10-sl-4fsc"
+model = "dtmc-sketches/grid-10-sl-4fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/grid-meet-sl-2fsc"
+model = "dtmc-sketches/grid-meet-sl-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/herman"
+model = "dtmc-sketches/herman"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/maze"
+model = "dtmc-sketches/maze"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/maze-sl-5"
+model = "dtmc-sketches/maze-sl-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/maze-sl-5:easy.props"
+model = "dtmc-sketches/maze-sl-5"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/pole"
+model = "dtmc-sketches/pole-jair24"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/pole-res"
+model = "dtmc-sketches/pole"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/pole-res:easy.props"
+model = "dtmc-sketches/pole"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/pole:easy.props"
+model = "dtmc-sketches/pole-jair24"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "archive/jair24-synthesis/refuel-06-res"
+model = "dtmc-sketches/refuel-06-res"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/crypt-4"
+model = "pomdps/crypt-4"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/crypt-4@m2"
+model = "pomdps/crypt-4"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/drone-4-1"
+model = "pomdps/drone-4-1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/drone-4-1@m2"
+model = "pomdps/drone-4-1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/drone-4-2"
+model = "pomdps/drone-4-2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/drone-4-2@m2"
+model = "pomdps/drone-4-2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/grid-avoid-4-0"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/grid-avoid-4-0-mo"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "uai22-mo.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/grid-avoid-4-0-mo@m2"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "uai22-mo.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/grid-avoid-4-0.1@m2"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/grid-avoid-4-0@m2"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/grid-large-30-5"
+model = "pomdps/grid-large-30-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/grid-large-30-5@m2"
+model = "pomdps/grid-large-30-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/hallway"
+model = "pomdps/hallway"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/hallway@m2"
+model = "pomdps/hallway"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/maze-alex@m2"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/maze-mo"
+model = "pomdps/maze-mo"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/maze-mo@m2"
+model = "pomdps/maze-mo"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/network-prio-2-8-20"
+model = "pomdps/network-prio-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/network-prio-2-8-20@m2"
+model = "pomdps/network-prio-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/nrp-8"
+model = "pomdps/nrp-8"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/nrp-8@m2"
+model = "pomdps/nrp-8"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/refuel-06@m2"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/rocks-12"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/uai22-pomdp/rocks-12@m2"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/crypt-4"
+model = "pomdps/crypt-4"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/crypt-4@m2"
+model = "pomdps/crypt-4"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/drone-4-1"
+model = "pomdps/drone-4-1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/drone-4-1@m2"
+model = "pomdps/drone-4-1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/drone-4-2"
+model = "pomdps/drone-4-2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/drone-4-2@m2"
+model = "pomdps/drone-4-2"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/grid-4-0.1"
+model = "pomdps/grid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/grid-4-0.1@m2"
+model = "pomdps/grid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/grid-4-0.3"
+model = "pomdps/grid-4-0.3"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/grid-4-0.3@m2"
+model = "pomdps/grid-4-0.3"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/grid-avoid-4-0"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/grid-avoid-4-0-mo"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "uai22-mo.props"]
+
+[[benchmark]]
+name = "archive/voihp/grid-avoid-4-0-mo@m2"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "uai22-mo.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/grid-avoid-4-0.1@m2"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/grid-avoid-4-0@m2"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/grid-large-10-5"
+model = "pomdps/grid-large-10-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/grid-large-10-5@m2"
+model = "pomdps/grid-large-10-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/grid-large-20-5"
+model = "pomdps/grid-large-20-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/grid-large-20-5@m2"
+model = "pomdps/grid-large-20-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/grid-large-30-5"
+model = "pomdps/grid-large-30-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/grid-large-30-5@m2"
+model = "pomdps/grid-large-30-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/maze-alex@m2"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/maze-mo"
+model = "pomdps/maze-mo"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/maze-mo@m2"
+model = "pomdps/maze-mo"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/maze-paper"
+model = "pomdps/maze-paper"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/maze-paper@m2"
+model = "pomdps/maze-paper"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/maze2-0"
+model = "pomdps/maze2-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/maze2-0.1"
+model = "pomdps/maze2-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/maze2-0.1@m2"
+model = "pomdps/maze2-0.1"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/maze2-0@m2"
+model = "pomdps/maze2-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/network-2-8-20"
+model = "pomdps/network-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/network-2-8-20@m2"
+model = "pomdps/network-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/network-3-8-20"
+model = "pomdps/network-3-8-20-voihp"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/network-3-8-20@m2"
+model = "pomdps/network-3-8-20-voihp"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/network-prio-2-8-20"
+model = "pomdps/network-prio-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/network-prio-2-8-20@m2"
+model = "pomdps/network-prio-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/network-prio-3-8-20"
+model = "pomdps/network-prio-3-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/network-prio-3-8-20@m2"
+model = "pomdps/network-prio-3-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/nrp-8"
+model = "pomdps/nrp-8"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/nrp-8@m2"
+model = "pomdps/nrp-8"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/refuel-06@m2"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/refuel-08"
+model = "pomdps/refuel-08"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/refuel-08@m2"
+model = "pomdps/refuel-08"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/rocks-12"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/rocks-12@m2"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "archive/voihp/rocks-16"
+model = "pomdps/rocks-16"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "archive/voihp/rocks-16@m2"
+model = "pomdps/rocks-16"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "dtmc/coin"
+model = "dtmc-sketches/coin"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "dtmc/coin/more"
+model = "dtmc-sketches/coin-more"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "dtmc/debug/badcolors"
+model = "dtmc-sketches/debug-badcolors"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "dtmc/debug/cryptographers"
+model = "dtmc-sketches/debug-cryptographers"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "dtmc/dice/5"
+model = "dtmc-sketches/dice-5"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "dtmc/grid/grid:easy.props"
+model = "dtmc-sketches/grid"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "dtmc/grid/grid:hard.props"
+model = "dtmc-sketches/grid"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "dtmc/grid/liveness"
+model = "dtmc-sketches/grid-liveness-safety"
+args = ["--sketch", "sketch.templ", "--props", "liveness.props"]
+
+[[benchmark]]
+name = "dtmc/grid/orig:optimal.props"
+model = "dtmc-sketches/grid-orig"
+args = ["--sketch", "sketch.templ", "--props", "optimal.props"]
+
+[[benchmark]]
+name = "dtmc/grid/safety"
+model = "dtmc-sketches/grid-liveness-safety"
+args = ["--sketch", "sketch.templ", "--props", "safety.props"]
+
+[[benchmark]]
+name = "dtmc/kydie"
+model = "dtmc-sketches/kydie"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "dtmc/maze/concise"
+model = "dtmc-sketches/maze-concise"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "dtmc/simon/herman/custom"
+model = "dtmc-sketches/herman-custom"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "mdp/maze"
+model = "mdps/maze"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "mdp/obstacles"
+model = "mdps/obstacles"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "mdp/simple"
+model = "mdps/simple"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "paynt-hard-examples/01-airportB7-h9-fn:property.props"
+model = "pomdps/tover-airportB7-h9-fn"
+args = ["--sketch", "model.drn", "--props", "property.props"]
+
+[[benchmark]]
+name = "paynt-hard-examples/02-airportB7-h8-fn:property.props"
+model = "pomdps/tover-airportB7-h8-fn"
+args = ["--sketch", "model.drn", "--props", "property.props"]
+
+[[benchmark]]
+name = "paynt-hard-examples/03-airportA3-dmax4-h9-fn:property.props"
+model = "pomdps/tover-airportA3-dmax4-h9-fn"
+args = ["--sketch", "model.drn", "--props", "property.props"]
+
+[[benchmark]]
+name = "paynt-hard-examples/04-refuel-N3E4-fn:property.props"
+model = "pomdps/tover-refuel-N3E4-fn"
+args = ["--sketch", "model.drn", "--props", "property.props"]
+
+[[benchmark]]
+name = "paynt-hard-examples/05-icy-h40-fp:property.props"
+model = "pomdps/tover-icy-h40-fp"
+args = ["--sketch", "model.drn", "--props", "property.props"]
+
+[[benchmark]]
+name = "paynt-hard-examples/06-control-airportB7-h9-Lstar-fn:property.props"
+model = "pomdps/tover-control-airportB7-h9-Lstar-fn"
+args = ["--sketch", "model.drn", "--props", "property.props"]
+
+[[benchmark]]
+name = "performance-test/4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/4x3-95@m2"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "performance-test/dpm-demo"
+model = "dtmc-sketches/dpm-demo"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/dpm-demo-jair24"
+model = "dtmc-sketches/dpm-demo-jair24"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/dpm-demo-jair24:compute.props"
+model = "dtmc-sketches/dpm-demo-jair24"
+args = ["--sketch", "sketch.templ", "--props", "compute.props"]
+
+[[benchmark]]
+name = "performance-test/dpm-demo-jair24:requests.props"
+model = "dtmc-sketches/dpm-demo-jair24"
+args = ["--sketch", "sketch.templ", "--props", "requests.props"]
+
+[[benchmark]]
+name = "performance-test/dpm-switch-q10"
+model = "mdp-sketches/dpm-switch-q10"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/frozenlake-8x8:discounted.props"
+model = "mdps/frozenlake-8x8"
+args = ["--sketch", "model-random.drn", "--props", "discounted.props"]
+
+[[benchmark]]
+name = "performance-test/grid-avoid-4-0"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/grid-avoid-4-0@m2"
+model = "pomdps/grid-avoid-4-0"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "performance-test/grid-jair24"
+model = "dtmc-sketches/grid-jair24"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/grid:easy.props"
+model = "dtmc-sketches/grid"
+args = ["--sketch", "sketch.templ", "--props", "easy.props"]
+
+[[benchmark]]
+name = "performance-test/grid:hard.props"
+model = "dtmc-sketches/grid"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "performance-test/herman-custom"
+model = "dtmc-sketches/herman-custom"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/kydie"
+model = "dtmc-sketches/kydie"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/maze-jair24"
+model = "dtmc-sketches/maze"
+args = ["--sketch", "sketch.templ", "--props", "hard.props"]
+
+[[benchmark]]
+name = "performance-test/maze-mdp"
+model = "mdps/maze"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/maze-slip"
+model = "pomdps/maze-slip"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/maze-slip@m2"
+model = "pomdps/maze-slip"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "performance-test/maze-steps:discounted.props"
+model = "mdps/maze-steps"
+args = ["--sketch", "model-random.drn", "--props", "discounted.props"]
+
+[[benchmark]]
+name = "performance-test/milos-aaai97"
+model = "pomdps/milos-aaai97"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/milos-aaai97@m2"
+model = "pomdps/milos-aaai97"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "performance-test/network-prio-2-8-20"
+model = "pomdps/network-prio-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/network-prio-2-8-20@m2"
+model = "pomdps/network-prio-2-8-20"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "performance-test/obstacles-10-6-skip-easy"
+model = "mdp-sketches/obstacles-10-6-skip-easy"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/obstacles-10-9-pull"
+model = "mdp-sketches/obstacles-10-9-pull"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/obstacles-8-6-skip"
+model = "mdp-sketches/obstacles-8-6-skip"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/resource-gathering-5:discounted.props"
+model = "mdps/resource-gathering-5"
+args = ["--sketch", "model-random.drn", "--props", "discounted.props"]
+
+[[benchmark]]
+name = "performance-test/rocks-12"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/rocks-12@m2"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props", "--fsc-memory-size", "2"]
+
+[[benchmark]]
+name = "performance-test/rover-1000"
+model = "mdp-sketches/rover-1000"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "performance-test/traffic-intersection:discounted.props"
+model = "mdps/traffic-intersection"
+args = ["--sketch", "model-random.drn", "--props", "discounted.props"]
+
+[[benchmark]]
+name = "performance-test/uav-roz"
+model = "mdp-sketches/uav-roz"
+args = ["--sketch", "sketch.templ", "--props", "sketch.props"]
+
+[[benchmark]]
+name = "q1/jair/sat_box-pushing-1fsc"
+model = "dtmc-sketches/box-pushing-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_box-pushing-2fsc"
+model = "dtmc-sketches/box-pushing-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_dpm"
+model = "dtmc-sketches/dpm-q1"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_grid"
+model = "dtmc-sketches/grid-jair24"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_grid-10-sl-4fsc"
+model = "dtmc-sketches/grid-10-sl-4fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_grid-meet-sl-2fsc"
+model = "dtmc-sketches/grid-meet-sl-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_grid3x3-1fsc"
+model = "dtmc-sketches/grid3x3-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_grid3x3-2fsc"
+model = "dtmc-sketches/grid3x3-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_herman"
+model = "dtmc-sketches/herman"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_maze"
+model = "dtmc-sketches/maze"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_maze-sl-5"
+model = "dtmc-sketches/maze-sl-5"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_pole"
+model = "dtmc-sketches/pole-jair24"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_pole-res"
+model = "dtmc-sketches/pole"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_recycling-2fsc"
+model = "dtmc-sketches/recycling-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_recycling-3fsc"
+model = "dtmc-sketches/recycling-3fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/sat_tiny_rewards"
+model = "dtmc-sketches/tiny_rewards"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/jair/unsat_box-pushing-1fsc"
+model = "dtmc-sketches/box-pushing-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_box-pushing-2fsc"
+model = "dtmc-sketches/box-pushing-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_dpm"
+model = "dtmc-sketches/dpm-q1"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_grid"
+model = "dtmc-sketches/grid-jair24"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_grid-10-sl-4fsc"
+model = "dtmc-sketches/grid-10-sl-4fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_grid-meet-sl-2fsc"
+model = "dtmc-sketches/grid-meet-sl-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_grid3x3-1fsc"
+model = "dtmc-sketches/grid3x3-1fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_grid3x3-2fsc"
+model = "dtmc-sketches/grid3x3-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_herman"
+model = "dtmc-sketches/herman"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_maze"
+model = "dtmc-sketches/maze"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_maze-sl-5"
+model = "dtmc-sketches/maze-sl-5"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_pole"
+model = "dtmc-sketches/pole-jair24"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_pole-res"
+model = "dtmc-sketches/pole"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_recycling-2fsc"
+model = "dtmc-sketches/recycling-2fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_recycling-3fsc"
+model = "dtmc-sketches/recycling-3fsc"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/jair/unsat_tiny_rewards"
+model = "dtmc-sketches/tiny_rewards"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_4x5x2-95"
+model = "pomdps/4x5x2-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_drone-4-1"
+model = "pomdps/drone-4-1"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_drone-4-2"
+model = "pomdps/drone-4-2"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_drone-8-2"
+model = "pomdps/drone-8-2"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_hallway"
+model = "pomdps/hallway2"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_milos-aaai97"
+model = "pomdps/milos-aaai97"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_network"
+model = "pomdps/network"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_nrp-8"
+model = "pomdps/nrp-8"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_query-s2"
+model = "pomdps/query-s2"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_query-s3"
+model = "pomdps/query-s3"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_refuel-20"
+model = "pomdps/refuel-20"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_1_rocks-12"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m1.props"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_4x5x2-95"
+model = "pomdps/4x5x2-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_milos-aaai97"
+model = "pomdps/milos-aaai97"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_network"
+model = "pomdps/network"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_nrp-8"
+model = "pomdps/nrp-8"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_query-s2"
+model = "pomdps/query-s2"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_query-s3"
+model = "pomdps/query-s3"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_2_refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_3_4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_3_4x5x2-95"
+model = "pomdps/4x5x2-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_3_grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_3_maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_3_network"
+model = "pomdps/network"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_3_query-s2"
+model = "pomdps/query-s2"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_3_query-s3"
+model = "pomdps/query-s3"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_3_refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_4_4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m4.props", "--fsc-memory-size", "4"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/sat_mem_4_grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "q1-sat-m4.props", "--fsc-memory-size", "4"]
+expected = "feasible: yes"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_4x5x2-95"
+model = "pomdps/4x5x2-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_drone-4-1"
+model = "pomdps/drone-4-1"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_drone-4-2"
+model = "pomdps/drone-4-2"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_drone-8-2"
+model = "pomdps/drone-8-2"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+note = "labelled unsat by molehill, but PAYNT finds a design with 0.959871 >= 0.95 (six Storm solvers agree; the exact check did not finish)"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_hallway"
+model = "pomdps/hallway2"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: yes"
+note = "labelled unsat by molehill, but a design reaches 0.21876403332039523 >= 0.2 in exact arithmetic"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_milos-aaai97"
+model = "pomdps/milos-aaai97"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_network"
+model = "pomdps/network"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_nrp-8"
+model = "pomdps/nrp-8"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_query-s2"
+model = "pomdps/query-s2"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_query-s3"
+model = "pomdps/query-s3"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_refuel-20"
+model = "pomdps/refuel-20"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_1_rocks-12"
+model = "pomdps/rocks-12"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m1.props"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_4x5x2-95"
+model = "pomdps/4x5x2-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_milos-aaai97"
+model = "pomdps/milos-aaai97"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_network"
+model = "pomdps/network"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_nrp-8"
+model = "pomdps/nrp-8"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_query-s2"
+model = "pomdps/query-s2"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_query-s3"
+model = "pomdps/query-s3"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_2_refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m2.props", "--fsc-memory-size", "2"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_3_4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_3_4x5x2-95"
+model = "pomdps/4x5x2-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_3_grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_3_maze-alex"
+model = "pomdps/maze-alex"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_3_network"
+model = "pomdps/network"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_3_query-s2"
+model = "pomdps/query-s2"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_3_query-s3"
+model = "pomdps/query-s3"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_3_refuel-06"
+model = "pomdps/refuel-06"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m3.props", "--fsc-memory-size", "3"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_4_4x3-95"
+model = "pomdps/4x3-95"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m4.props", "--fsc-memory-size", "4"]
+expected = "feasible: no"
+
+[[benchmark]]
+name = "q1/pomdps/unsat_mem_4_grid-avoid-4-0.1"
+model = "pomdps/grid-avoid-4-0.1"
+args = ["--sketch", "sketch.templ", "--props", "q1-unsat-m4.props", "--fsc-memory-size", "4"]
+expected = "feasible: no"
